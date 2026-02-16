@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshMart Monitor</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="global-header">
+      <div class="brand-row">
+        <div class="brand-block">
+          <div class="logo">✶</div>
+          <div>
+            <h1>FreshMart</h1>
+            <p>Grocery Ops Portal</p>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <input type="text" aria-label="search" value="Search inventory, orders, and alerts" readonly />
+        </div>
+        <button id="start-btn">Start Shift</button>
+      </div>
+      <nav class="nav-row" aria-label="Primary">
+        <a href="departments.html">Departments</a>
+        <a href="pickup-delivery.html">Pickup & Delivery</a>
+        <a href="reorder-center.html">Reorder Center</a>
+        <a href="store-health.html">Store Health</a>
+        <a href="game-example.html">Game Example</a>
+        <a href="page-two-anomalies.html">Page Two</a>
+        <a href="page-three-fixit.html">Page Three</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <aside class="side-panel">
+        <h2>Manager Notes</h2>
+        <ul>
+          <li>Keep checkout queues under 5 mins.</li>
+          <li>Watch cooler temperatures every 30 mins.</li>
+          <li>Resolve all website anomalies quickly.</li>
+          <li class="glitch-hint">H1NT: c1ick 0rang3 cards b3f0re th3y turn r3d.</li>
+        </ul>
+      </aside>
+
+      <section class="main-content">
+        <section class="hud">
+          <div class="stat">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat">
+            <span>Time Left</span>
+            <strong id="time-left">90</strong>
+          </div>
+          <div class="stat warning">
+            <span>Oldest Anomaly</span>
+            <strong id="oldest-anomaly">0.0s</strong>
+          </div>
+        </section>
+
+        <section class="site-grid" id="store-grid">
+          <article class="panel" data-normal-title="Weekly Specials" data-anomaly-title="WEEKLY SPOILERS ⚠️" id="specials">
+            <h3>Weekly Specials</h3>
+            <ul>
+              <li>Honeycrisp Apples — $1.99/lb</li>
+              <li>Organic Eggs (12ct) — $3.49</li>
+              <li>Whole Grain Bread — $2.89</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-normal-title="Produce Inventory" data-anomaly-title="Produce ???" id="produce">
+            <h3>Produce Inventory</h3>
+            <ul>
+              <li>Bananas: 142 bunches</li>
+              <li>Tomatoes: 88 lbs</li>
+              <li>Spinach: 43 crates</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-normal-title="Bakery Orders" data-anomaly-title="Bakery ERROR 404" id="bakery">
+            <h3>Bakery Orders</h3>
+            <ul>
+              <li>Sourdough Loaf × 12</li>
+              <li>Blueberry Muffin Pack × 9</li>
+              <li>Cinnamon Rolls × 6 trays</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-normal-title="Delivery Queue" data-anomaly-title="Delivery Delay Detected" id="delivery">
+            <h3>Delivery Queue</h3>
+            <ul>
+              <li>Truck #12 — Arriving 10:15 AM</li>
+              <li>Truck #07 — Arriving 10:45 AM</li>
+              <li>Truck #03 — Arriving 11:30 AM</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-normal-title="Register Status" data-anomaly-title="Register Chaos" id="registers">
+            <h3>Register Status</h3>
+            <ul>
+              <li>Lane 1: Open</li>
+              <li>Lane 2: Open</li>
+              <li>Lane 3: Break</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-normal-title="Cold Storage" data-anomaly-title="Cold Storage Meltdown" id="storage">
+            <h3>Cold Storage</h3>
+            <ul>
+              <li>Dairy Cooler: 36°F</li>
+              <li>Frozen Section: -4°F</li>
+              <li>Back Room Fridge: 38°F</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="instructions">
+          <p><strong>How to play:</strong> Watch this store page for abnormalities. Click glitched modules as soon as they appear.</p>
+          <p>If any anomaly remains active for too long, your shift ends immediately.</p>
+          <p class="glitch-hint">sys_msg:// an0maly ttl < 7 sec // patch n0w</p>
+          <p class="glitch-hint">ops_hint.exe: when panel t1tle l00ks wr0ng, tap it.</p>
+          <p id="status">Press <em>Start Shift</em> to begin scanning for anomalies.</p>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
